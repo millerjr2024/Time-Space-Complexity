@@ -1,0 +1,13 @@
+def is_power_of_eight(n):
+    if n < 1:
+        return False
+    while n % 8 == 0:
+        n = n // 8
+    return n == 1
+
+# Example usage
+num = int(input("Enter a number: "))
+if is_power_of_eight(num):
+    print(f"{num} is a power of 8.")
+else:
+    print(f"{num} is NOT a power of 8.")

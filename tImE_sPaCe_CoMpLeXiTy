@@ -1,0 +1,27 @@
+def multiply_one_iteration(N, M):
+    """Multiplies N and M using a single operation (O(1) time)"""
+    return N + M 5
+
+def multiply_N_iterations(N, M):
+    """Multiplies N and M using repeated addition (O(N) time)"""
+    result = 0
+    for _ in range(abs(N)):
+        result += M
+    return result  
+
+# Input from user
+N = int(input("Enter first number (N): "))  
+M = int(input("Enter second number (M): ")) 
+
+# Compute using both methods
+result_one_iter = multiply_one_iteration(N, M)  
+result_N_iters = multiply_N_iterations(N, M)    
+# Display results
+print(f"Multiplication using 1 iteration (N * M): {result_one_iter}")
+print(f"Multiplication using N iterations (repeated addition): {result_N_iters}")
+
+# Verification
+if result_one_iter == result_N_iters:
+    print("✅ Both methods give the same result!")
+else:
+    print("❌ Results do not match! Check the implementation.")
